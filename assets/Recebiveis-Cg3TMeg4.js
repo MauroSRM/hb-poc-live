@@ -1,1 +1,0 @@
-import{j as r}from"./index.poc-DaYuCFeE.js";import{C as o,T as s,V as e}from"./_poc-feature-irma-vazia-AnDo3CMC.js";function t(){return r.jsx(o,{children:r.jsx(s,{children:r.jsx(e,{})})})}export{t as default};
